@@ -130,3 +130,7 @@ All figures below are taken directly from the script outputs (excluding Super Ov
 | Arun Jaitley Stadium, Delhi | 171.4 |
 | Eden Gardens, Kolkata | 168.4 |
 | Barsapara Stadium, Guwahati | 159.7 |
+
+## Data Source
+
+Public IPL 2026 dataset for educational use. The dataset notes credit ESPNcricinfo, the official IPL website and Google.
